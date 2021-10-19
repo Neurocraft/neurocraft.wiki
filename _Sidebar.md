@@ -1,6 +1,6 @@
 ## Software
 * [Releases](https://github.com/Neurocraft/neurocraft/releases)
-* [quick Install](https://github.com/Neurocraft/neurocraft/wiki/Quick-Install)
+* [Quick Install](https://github.com/Neurocraft/neurocraft/wiki/Quick-Install)
 * [User Manual](https://www.neurocraft.co.uk/#download)
 * [[Troubleshooting]]
 
