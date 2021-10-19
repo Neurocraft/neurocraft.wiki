@@ -1,5 +1,5 @@
 ## Software
-* [[Releases]]
+* [Releases](https://github.com/Neurocraft/neurocraft/releases)
 * [Install](https://www.neurocraft.co.uk/#download)
 * [User Manual](https://www.neurocraft.co.uk/#download)
 * [[Troubleshooting]]
