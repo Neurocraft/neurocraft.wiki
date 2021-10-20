@@ -5,7 +5,7 @@
 
 ## Manuals
 * [User Manual](https://github.com/Neurocraft/neurocraft/wiki/Quick-Install)
-* [[Datasets]](https://github.com/Neurocraft/neurocraft/wiki/Datasets)
+* [Datasets](https://github.com/Neurocraft/neurocraft/wiki/Datasets)
 
 ## Community
 * [[Manifesto]]
