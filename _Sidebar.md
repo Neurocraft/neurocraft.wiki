@@ -4,7 +4,7 @@
 * [Troubleshooting](https://neurocraft.talkyard.net/)
 
 ## Manuals
-* [User Manual](https://github.com/Neurocraft/neurocraft/wiki/Quick-Install)
+* [User Manual](https://github.com/Neurocraft/neurocraft/wiki/User-Manual)
 * [Datasets](https://github.com/Neurocraft/neurocraft/wiki/Datasets)
 
 ## Community
