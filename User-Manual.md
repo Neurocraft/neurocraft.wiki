@@ -89,7 +89,7 @@ You can trim network connections by using a threshold value. In this way you can
 <img src="https://github.com/Neurocraft/neurocraft/blob/main/images/Coconi_graph_thresholding.gif" width=75%>
 
 #### 2.2.4 Propagation models
-As an exploratory feature, you can model how activity is propagated through your network using the `dendrogram` map. **🚨This calculation is based on the inter-area phase difference and can be very unstable under circumstances - use with caution 🚨. **
+As an exploratory feature, you can model how activity is propagated through your network using the `dendrogram` map. **🚨This calculation is based on the inter-area phase difference and can be very unstable under circumstances - use with caution 🚨.**
 
 <img src="https://github.com/Neurocraft/neurocraft/blob/main/images/Coconi_dendrogram.gif" width=75%>
 
