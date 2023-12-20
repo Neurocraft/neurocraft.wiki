@@ -37,11 +37,11 @@ By following these steps, you'll be able to efficiently transfer necessary files
 
 After establishing a connection to your remote desktop, follow these steps to start MATLAB. This process involves a few extra steps beyond the usual method.
 
-1. **Select a Powerful Machine via Nan Terminals**
+1. **Connect a processing machine via `Nan Terminals` **
 
     1. Navigate to `Applications -> Nan Terminals`.
-    1. Choose a terminal from the available options (see figure: left hand side). This selection connects you to a powerful machine capable of running your analysis.
-    1. Your NaN desktop acts merely as an entry point to these machines. Once you select a terminal, you interact with it through a terminal window (see figure: central window).
+    1. Choose a terminal from the available options (see figure: left hand side). This selection connects you to a machine powerful enough to run your analysis.
+    1. Your NaN desktop acts merely as an entry point to these instances. Once you select a terminal, you interact with it through a terminal window (see figure: central window).
 
 1. **Launch MATLAB**:
 
