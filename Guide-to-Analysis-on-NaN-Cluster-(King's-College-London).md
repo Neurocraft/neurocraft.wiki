@@ -4,7 +4,7 @@
 
 Before accessing the NaN platform, ensure you have the following:
 
-1. **VPN Connection to KCL Intranet**: As a first step you need to connect to King's intranet. The links below are not accessible outside of KCL network perimeters.
+1. **VPN Connection to KCL Intranet**: As a first step you need to connect to King's intranet. The links below are not accessible outside of KCL's network perimeter.
 1. **Neuroimaging Analysis Network (NaN) Account**: Create an account at NaN for accessing various neuroimaging tools and resources. For account creation and more information, visit [NaN Accounts](https://mri.nan.kcl.ac.uk/mediawiki/index.php?title=NaN_Accounts).
 1. **Remote Desktop with NoMachine**: Install and configure NoMachine for remote desktop access. Learn more about setup and usage at [NoMachine Guide](https://mri.nan.kcl.ac.uk/mediawiki/index.php?title=NoMachine).
 
